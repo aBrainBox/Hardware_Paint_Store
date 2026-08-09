@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Product Catalog — Vortex Hardware & Paint Store</title>
+  <meta name="description" content="Browse our extensive product catalog of power tools, architectural paints, electrical supplies, plumbing fittings, and fasteners.">
+  <link rel="canonical" href="https://www.vortexhardware.com/products.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo" aria-label="Vortex Hardware Home">
+          <div class="brand-icon"><i class="bi bi-tools"></i></div>
+          <div class="brand-text">
+            <span class="brand-name">VORTEX</span>
+            <span class="brand-tagline">HARDWARE &amp; PAINT</span>
+          </div>
+        </a>
+
+        <nav class="nav-menu" aria-label="Primary Navigation">
+          <div class="nav-item-dropdown">
+            <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+              Home <i class="bi bi-chevron-down dropdown-icon"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html" class="dropdown-item">Home 1 (Classic)</a></li>
+              <li><a href="home2.html" class="dropdown-item">Home 2 (Premium Grid)</a></li>
+            </ul>
+          </div>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="products.html" class="nav-link active">Products</a>
+          <a href="categories.html" class="nav-link">Categories</a>
+          <a href="brands.html" class="nav-link">Brands</a>
+          <a href="bulk-orders.html" class="nav-link">Bulk Orders</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="rtl-toggle-btn" title="Toggle RTL layout" aria-label="Toggle layout direction">RTL</button>
+          <button type="button" class="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle dark and light mode">
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <button type="button" class="btn btn-primary btn-sm btn-quote-desktop trigger-quote-modal">
+            <span>Get a Quote</span>
+            <i class="bi bi-arrow-right"></i>
+          </button>
+          <button type="button" class="mobile-nav-toggle" aria-label="Open mobile menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas -->
+  <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside class="mobile-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-header">
+      <div class="brand-logo">
+        <div class="brand-icon"><i class="bi bi-tools"></i></div>
+        <div class="brand-text">
+          <span class="brand-name">VORTEX</span>
+          <span class="brand-tagline">HARDWARE &amp; PAINT</span>
+        </div>
+      </div>
+      <button type="button" class="mobile-drawer-close" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item mobile-dropdown">
+        <a href="#" class="mobile-dropdown-toggle">
+          <span>Home</span> <i class="bi bi-chevron-down mobile-dropdown-icon"></i>
+        </a>
+        <ul class="mobile-submenu">
+          <li><a href="index.html" class="mobile-submenu-item">Home 1 (Classic)</a></li>
+          <li><a href="home2.html" class="mobile-submenu-item">Home 2 (Premium Grid)</a></li>
+        </ul>
+      </li>
+      <li class="mobile-nav-item"><a href="about.html"><span>About Us</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="products.html" class="active"><span>Products</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="categories.html"><span>Categories</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="brands.html"><span>Brands</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="bulk-orders.html"><span>Bulk Orders</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="contact.html"><span>Contact &amp; Store</span> <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-lg w-100 trigger-quote-modal">
+        <i class="bi bi-file-earmark-text"></i> Request a Quote
+      </button>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Page Header Banner -->
+    <section style="background: var(--bg-surface); border-bottom: 1px solid var(--border-subtle); padding: 3rem 0;">
+      <div class="container" style="text-align: center;">
+        <span class="section-tag" style="display: inline-flex; justify-content: center; margin-bottom: 0.75rem;"><i class="bi bi-box-seam-fill" style="margin-right: 0.35rem;"></i> Store Inventory</span>
+        <h1 style="font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 0.5rem;">Commercial Product Catalog</h1>
+        <p style="font-size: 1.05rem; color: var(--text-secondary); max-width: 680px; margin: 0 auto;">
+          Explore our complete inventory of trade-certified power tools, paints, electrical cabling, plumbing valves, and heavy fasteners.
+        </p>
+      </div>
+    </section>
+
+    <!-- Catalog Main Area -->
+    <section class="section-spacing-sm">
+      <div class="container">
+        <div class="catalog-layout">
+          <!-- Left Sidebar Filters -->
+          <aside class="catalog-sidebar" aria-label="Product Filters">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+              <h3 style="font-size: 1.15rem; margin: 0;">Filter Catalog</h3>
+              <button type="button" id="reset-filters-btn" class="btn btn-sm btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.5rem; min-height: 28px;">
+                Reset All
+              </button>
+            </div>
+
+            <!-- Filter: Category -->
+            <div class="filter-group">
+              <div class="filter-title">
+                <span>Department</span>
+                <i class="bi bi-chevron-down"></i>
+              </div>
+              <div class="filter-options-list">
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="category-filter-checkbox" value="tools">
+                  <span>Tools &amp; Equipment (8)</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="category-filter-checkbox" value="paints">
+                  <span>Paints &amp; Finishes (6)</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="category-filter-checkbox" value="electrical">
+                  <span>Electrical &amp; Cables (5)</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="category-filter-checkbox" value="plumbing">
+                  <span>Plumbing &amp; Valves (6)</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="category-filter-checkbox" value="hardware">
+                  <span>Building Hardware (7)</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="category-filter-checkbox" value="safety">
+                  <span>Safety &amp; PPE (4)</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Filter: Brand -->
+            <div class="filter-group">
+              <div class="filter-title">
+                <span>Brand</span>
+                <i class="bi bi-chevron-down"></i>
+              </div>
+              <div class="filter-options-list">
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="bosch">
+                  <span>Bosch Pro</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="dewalt">
+                  <span>DeWalt</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="asian paints">
+                  <span>Asian Paints</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="dulux">
+                  <span>Dulux</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="schneider">
+                  <span>Schneider</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="astral">
+                  <span>Astral</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="fischer">
+                  <span>Fischer</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" class="brand-filter-checkbox" value="3m">
+                  <span>3M Safety</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Filter: Availability -->
+            <div class="filter-group">
+              <div class="filter-title">
+                <span>Availability</span>
+              </div>
+              <div class="filter-options-list">
+                <label class="custom-checkbox">
+                  <input type="checkbox" checked>
+                  <span>In-Store Ready</span>
+                </label>
+                <label class="custom-checkbox">
+                  <input type="checkbox" checked>
+                  <span>Bulk Order Pallet</span>
+                </label>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Product Grid Area -->
+          <div class="catalog-content-side">
+            <!-- Toolbar -->
+            <div class="catalog-toolbar">
+              <div class="catalog-search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" id="catalog-search-input" class="form-control" placeholder="Search catalog by name, code, or spec...">
+              </div>
+
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <span id="catalog-result-count" style="font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap;">
+                  12 Products Found
+                </span>
+
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                  <label for="catalog-sort-select" style="font-size: 0.8125rem; font-weight: 600; color: var(--text-muted); white-space: nowrap;">Sort By:</label>
+                  <select id="catalog-sort-select" class="form-select" style="width: auto; height: 38px; font-size: 0.8125rem; padding: 0.35rem 0.75rem;">
+                    <option value="featured">Featured First</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name-az">Product Name: A to Z</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="catalog-products-grid" class="grid grid-3">
+              <!-- Item 1 -->
+              <article class="product-card" data-name="20V Brushless Cordless Drill" data-category="tools" data-brand="bosch" data-price="149" data-spec="65Nm High torque 2-speed metal gearbox with 2x 4.0Ah Li-Ion batteries">
+                <div class="product-thumb-container">
+                  <img src="assets/images/drill-brushless.png" alt="20V Brushless Cordless Drill" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Bosch Pro</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Power Tools</span>
+                  <h3 class="product-title"><a href="product-details.html">20V Brushless Cordless Drill</a></h3>
+                  <p class="product-spec-preview">65Nm High torque, 2-speed metal gearbox with 2x 4.0Ah Li-Ion batteries &amp; fast charger.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$149.00 / unit</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="20V Brushless Cordless Drill" data-category="Tools">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 2 -->
+              <article class="product-card" data-name="Interior Velvet Matte 10L Paint" data-category="paints" data-brand="asian paints" data-price="62" data-spec="Ultra scrubbable stain resistant acrylic formula with low VOC">
+                <div class="product-thumb-container">
+                  <img src="assets/images/paint-can-matte.png" alt="Interior Velvet Matte 10L Paint" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Asian Paints</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Paints &amp; Finishes</span>
+                  <h3 class="product-title"><a href="product-details.html">Interior Velvet Matte 10L</a></h3>
+                  <p class="product-spec-preview">Ultra-scrubbable stain-resistant acrylic formula with low VOC and superior opacity.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$62.00 / 10L</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Interior Velvet Matte 10L" data-category="Paints">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 3 -->
+              <article class="product-card" data-name="2.5 sqmm FR Cable 90m Reel" data-category="electrical" data-brand="schneider" data-price="48.5" data-spec="100% pure electrolytic copper conductor flame retardant">
+                <div class="product-thumb-container">
+                  <img src="assets/images/wire-cable-reel.png" alt="Flame Retardant Electrical Cable Reel" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Schneider</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Electrical</span>
+                  <h3 class="product-title"><a href="product-details.html">2.5 sqmm FR Cable (90m Reel)</a></h3>
+                  <p class="product-spec-preview">100% pure electrolytic copper conductor with flame-retardant thermal insulation.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$48.50 / spool</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="2.5 sqmm FR Cable (90m Reel)" data-category="Electrical">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 4 -->
+              <article class="product-card" data-name="1-Inch Brass Ball Valve Pro" data-category="plumbing" data-brand="astral" data-price="18.2" data-spec="Forged solid brass body 400 PSI water oil gas applications">
+                <div class="product-thumb-container">
+                  <img src="assets/images/brass-valve.png" alt="Heavy-Duty Brass Ball Valve" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Astral</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Plumbing</span>
+                  <h3 class="product-title"><a href="product-details.html">1-Inch Brass Ball Valve Pro</a></h3>
+                  <p class="product-spec-preview">Forged solid brass body rated for 400 PSI water, oil, and gas applications with vinyl lever.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$18.20 / unit</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="1-Inch Brass Ball Valve Pro" data-category="Plumbing">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 5 -->
+              <article class="product-card" data-name="Stainless Fastener & Anchor Kit" data-category="hardware" data-brand="fischer" data-price="34" data-spec="500 piece assortment 304 stainless steel masonry anchors screws">
+                <div class="product-thumb-container">
+                  <img src="assets/images/fasteners-pack.png" alt="Stainless Steel Fastener & Anchor Pro Set" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Fischer</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Hardware</span>
+                  <h3 class="product-title"><a href="product-details.html">Stainless Fastener &amp; Anchor Kit</a></h3>
+                  <p class="product-spec-preview">500-piece assortment of 304 stainless steel masonry anchors, wood screws, and nylon plugs.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$34.00 / box</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Stainless Fastener & Anchor Kit" data-category="Hardware">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 6 -->
+              <article class="product-card" data-name="Digital Laser Measure 50M" data-category="tools" data-brand="dewalt" data-price="79" data-spec="1.5mm precision accuracy area volume IP54 dust protection">
+                <div class="product-thumb-container">
+                  <img src="assets/images/laser-tape-measure.png" alt="Digital Laser Distance Meter 50m" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">DeWalt</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Measuring Tools</span>
+                  <h3 class="product-title"><a href="product-details.html">Digital Laser Measure 50M</a></h3>
+                  <p class="product-spec-preview">±1.5mm precision accuracy, area/volume calculation, IP54 dust and splash protection.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$79.00 / unit</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Digital Laser Measure 50M" data-category="Tools">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 7 -->
+              <article class="product-card" data-name="Pro Finish 9-Inch Roller Set" data-category="paints" data-brand="dulux" data-price="16.5" data-spec="High density microfiber roller sleeve steel frame tray">
+                <div class="product-thumb-container">
+                  <img src="assets/images/paint-roller-kit.png" alt="Pro Paint Roller & Tray Kit" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Dulux</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Painting Tools</span>
+                  <h3 class="product-title"><a href="product-details.html">Pro Finish 9-Inch Roller Set</a></h3>
+                  <p class="product-spec-preview">High-density microfiber roller sleeve, heavy-duty steel frame, and deep textured paint tray.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$16.50 / set</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Pro Finish 9-Inch Roller Set" data-category="Paints">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 8 -->
+              <article class="product-card" data-name="Site Safety PPE Pro Bundle" data-category="safety" data-brand="3m" data-price="22" data-spec="ANSI certified ratchet hardhat anti fog UV400 spectacles">
+                <div class="product-thumb-container">
+                  <img src="assets/images/safety-helmet-goggles.png" alt="Site Pro Safety Helmet & Goggles" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">3M Pro</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Safety &amp; PPE</span>
+                  <h3 class="product-title"><a href="product-details.html">Site Safety PPE Pro Bundle</a></h3>
+                  <p class="product-spec-preview">ANSI Z89.1 certified ratchet hardhat with anti-fog UV400 polycarbonate safety spectacles.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$22.00 / kit</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Site Safety PPE Pro Bundle" data-category="Safety">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 9 -->
+              <article class="product-card" data-name="Heavy-Duty SDS Max Rotary Hammer" data-category="tools" data-brand="dewalt" data-price="289" data-spec="12J Impact energy 1350W motor anti-vibration control safety clutch">
+                <div class="product-thumb-container">
+                  <img src="assets/images/rotary-hammer.png" alt="Heavy-Duty SDS Max Rotary Hammer" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">DeWalt</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Power Tools</span>
+                  <h3 class="product-title"><a href="product-details.html">Heavy-Duty SDS Max Rotary Hammer</a></h3>
+                  <p class="product-spec-preview">12J Impact energy, 1350W motor with active vibration control and safety overload clutch.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$289.00 / unit</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Heavy-Duty SDS Max Rotary Hammer" data-category="Tools">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 10 -->
+              <article class="product-card" data-name="Exterior WeatherShield 10L Paint" data-category="paints" data-brand="dulux" data-price="75" data-spec="Premium weather proof dirt resistance low VOC matte finish">
+                <div class="product-thumb-container">
+                  <img src="assets/images/paint-exterior.png" alt="Exterior WeatherShield 10L Paint" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Dulux</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Paints &amp; Finishes</span>
+                  <h3 class="product-title"><a href="product-details.html">Exterior WeatherShield 10L</a></h3>
+                  <p class="product-spec-preview">Premium weather-proof coating with advanced dirt resistance and long-lasting color lock.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$75.00 / 10L</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Exterior WeatherShield 10L Paint" data-category="Paints">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 11 -->
+              <article class="product-card" data-name="Heavy-Duty PVC Conduit Pipe Pack" data-category="electrical" data-brand="schneider" data-price="29.5" data-spec="20mm diameter 3m length flame retardant pack of 10">
+                <div class="product-thumb-container">
+                  <img src="assets/images/wire-cable-reel.png" alt="Heavy-Duty PVC Conduit Pack" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Schneider</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Electrical</span>
+                  <h3 class="product-title"><a href="product-details.html">Heavy-Duty PVC Conduit (10-Pack)</a></h3>
+                  <p class="product-spec-preview">20mm diameter, 3m length flame-retardant PVC conduit pipes for safe industrial wiring routing.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$29.50 / pack</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Heavy-Duty PVC Conduit (10-Pack)" data-category="Electrical">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Item 12 -->
+              <article class="product-card" data-name="Premium Solid Brass Padlock 50mm" data-category="hardware" data-brand="fischer" data-price="14.5" data-spec="Hardened steel shackle dual locking mechanism anti rust protective coating">
+                <div class="product-thumb-container">
+                  <img src="assets/images/fasteners-pack.png" alt="Premium Solid Brass Padlock 50mm" loading="lazy">
+                  <div class="product-badges">
+                    <span class="badge-pill badge-brand">Fischer</span>
+                    <span class="badge-pill badge-stock">In Stock</span>
+                  </div>
+                </div>
+                <div class="product-body">
+                  <span class="product-category-label">Hardware</span>
+                  <h3 class="product-title"><a href="product-details.html">Premium Solid Brass Padlock 50mm</a></h3>
+                  <p class="product-spec-preview">Hardened steel shackle with dual lever locking mechanism and anti-corrosion protective body coating.</p>
+                  <div class="product-meta-row">
+                    <div class="product-price-guide">
+                      <span>Trade Price</span>
+                      <strong>$14.50 / unit</strong>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-enquire trigger-quote-modal" data-product="Premium Solid Brass Padlock 50mm" data-category="Hardware">
+                      Enquire
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quote Modal -->
+  <div class="modal-overlay" id="quote-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modal-title" style="font-size: 1.25rem; margin: 0;">Request a Product Quote</h3>
+        <button type="button" class="modal-close-btn" aria-label="Close quote modal"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="modal-body">
+        <form class="enquiry-form" data-validate="true">
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label class="form-label">Full Name / Business Name *</label>
+            <input type="text" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="grid grid-2" style="margin-bottom: 1rem;">
+            <div class="form-group">
+              <label class="form-label">Phone Number *</label>
+              <input type="tel" class="form-control" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-control" placeholder="name@domain.com" required>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label class="form-label">Product Name</label>
+            <input type="text" id="modal-product-name" class="form-control" placeholder="Selected Product">
+          </div>
+          <div class="form-group" style="margin-bottom: 1.25rem;">
+            <label class="form-label">Estimated Quantity &amp; Specifications</label>
+            <textarea class="form-control" rows="3" placeholder="Quantities required, delivery timing, or jobsite location..."></textarea>
+          </div>
+          <div style="display: flex; gap: 0.75rem; justify-content: flex-end;">
+            <button type="button" class="btn btn-outline modal-cancel">Cancel</button>
+            <button type="submit" class="btn btn-primary">
+              <i class="bi bi-send-fill"></i> Send Quote Request
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #fff;">
+            <div class="brand-icon"><i class="bi bi-tools"></i></div>
+            <div class="brand-text">
+              <span class="brand-name" style="color: #fff;">VORTEX</span>
+              <span class="brand-tagline">HARDWARE &amp; PAINT</span>
+            </div>
+          </a>
+          <p>
+            Commercial hardware retailer, architectural paint dealer, and contractor supplier. Supplying dependable tools, fittings, and building materials since 1998.
+          </p>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Products -->
+        <div>
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=tools" class="footer-link">Hand &amp; Power Tools</a></li>
+            <li><a href="products.html?category=paints" class="footer-link">Paints &amp; Primers</a></li>
+            <li><a href="products.html?category=electrical" class="footer-link">Electrical Supplies</a></li>
+            <li><a href="products.html?category=plumbing" class="footer-link">Plumbing &amp; Valves</a></li>
+            <li><a href="products.html?category=hardware" class="footer-link">Building Hardware</a></li>
+            <li><a href="products.html?category=safety" class="footer-link">Safety &amp; PPE</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Company -->
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About Store</a></li>
+            <li><a href="categories.html" class="footer-link">Categories Hub</a></li>
+            <li><a href="brands.html" class="footer-link">Authorized Brands</a></li>
+            <li><a href="bulk-orders.html" class="footer-link">Bulk Orders &amp; B2B</a></li>
+            <li><a href="contact.html" class="footer-link">Store Location</a></li>
+            <li><a href="coming-soon.html" class="footer-link">Pro Desk Launch</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Direct Hotline -->
+        <div class="footer-newsletter">
+          <h4 class="footer-heading">Get Product Updates</h4>
+          <p>Subscribe for seasonal inventory arrivals, contractor promotions, and trade updates.</p>
+          
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address" required aria-label="Email address for newsletter">
+            <button type="submit" class="btn btn-primary btn-sm" style="min-height: 44px;">Subscribe</button>
+          </form>
+
+          <div style="font-size: 0.85rem; color: var(--charcoal-400); margin-top: 1rem;">
+            <div><i class="bi bi-geo-alt text-accent"></i> 450 Industrial Pkwy, Metropolis</div>
+            <div style="margin-top: 0.25rem;"><i class="bi bi-telephone text-accent"></i> +1 (800) 555-0199</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Vortex Hardware &amp; Paint Store. All rights reserved.
+        </div>
+        <div class="footer-legal-links">
+          <a href="about.html">Privacy Policy</a>
+          <a href="about.html">Terms of Supply</a>
+          <a href="about.html">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Primary Meta -->
+  <title>Vortex Hardware &amp; Paint — Premium Interactive Showcase</title>
+  <meta name="description" content="Discover our interactive paint color visualizer, material calculators, professional power tools, and building hardware. Optimized contractor solutions.">
+  <meta name="keywords" content="hardware store, paint visualizer, paint estimator, power tools, contractor supplies">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.vortexhardware.com/home2.html">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Core CSS & Themes -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       STICKY NAVBAR (WITH DROPDOWN)
+       ======================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Logo Lockup -->
+        <a href="index.html" class="brand-logo" aria-label="Vortex Hardware Home">
+          <div class="brand-icon">
+            <i class="bi bi-tools"></i>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">VORTEX</span>
+            <span class="brand-tagline">HARDWARE &amp; PAINT</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-menu" aria-label="Primary Navigation">
+          <div class="nav-item-dropdown">
+            <a href="#" class="nav-link dropdown-toggle active" aria-haspopup="true" aria-expanded="false">
+              Home <i class="bi bi-chevron-down dropdown-icon"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html" class="dropdown-item">Home 1 (Classic)</a></li>
+              <li><a href="home2.html" class="dropdown-item active">Home 2 (Premium Grid)</a></li>
+            </ul>
+          </div>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="products.html" class="nav-link">Products</a>
+          <a href="categories.html" class="nav-link">Categories</a>
+          <a href="brands.html" class="nav-link">Brands</a>
+          <a href="bulk-orders.html" class="nav-link">Bulk Orders</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <!-- RTL Switcher -->
+          <button type="button" class="rtl-toggle-btn" title="Toggle RTL / LTR layout" aria-label="Toggle layout direction">RTL</button>
+          
+          <!-- Dark/Light Theme Toggle -->
+          <button type="button" class="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle dark and light mode">
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+          </button>
+
+          <!-- Primary Quote CTA -->
+          <button type="button" class="btn btn-primary btn-sm btn-quote-desktop trigger-quote-modal">
+            <span>Get a Quote</span>
+            <i class="bi bi-arrow-right"></i>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" class="mobile-nav-toggle" aria-label="Open mobile menu" aria-expanded="false">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MOBILE NAVIGATION OFFCANVAS DRAWER (WITH SUBMENU)
+       ======================================================================== -->
+  <div class="mobile-drawer-overlay" aria-hidden="true"></div>
+  <aside class="mobile-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-header">
+      <div class="brand-logo">
+        <div class="brand-icon"><i class="bi bi-tools"></i></div>
+        <div class="brand-text">
+          <span class="brand-name">VORTEX</span>
+          <span class="brand-tagline">HARDWARE &amp; PAINT</span>
+        </div>
+      </div>
+      <button type="button" class="mobile-drawer-close" aria-label="Close menu">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item mobile-dropdown active">
+        <a href="#" class="mobile-dropdown-toggle">
+          <span>Home</span> <i class="bi bi-chevron-down mobile-dropdown-icon"></i>
+        </a>
+        <ul class="mobile-submenu" style="max-height: 100px;">
+          <li><a href="index.html" class="mobile-submenu-item">Home 1 (Classic)</a></li>
+          <li><a href="home2.html" class="mobile-submenu-item active">Home 2 (Premium Grid)</a></li>
+        </ul>
+      </li>
+      <li class="mobile-nav-item"><a href="about.html"><span>About Us</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="products.html"><span>Products</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="categories.html"><span>Categories</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="brands.html"><span>Brands</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="bulk-orders.html"><span>Bulk Orders</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="contact.html"><span>Contact &amp; Store</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="coming-soon.html"><span>Pro Desk Launch</span> <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-lg w-100 trigger-quote-modal">
+        <i class="bi bi-file-earmark-text"></i> Request a Quote
+      </button>
+      <div class="store-quick-contact">
+        <div><i class="bi bi-telephone-fill text-accent"></i> +1 (800) 555-0199</div>
+        <div><i class="bi bi-geo-alt-fill text-accent"></i> 450 Industrial Pkwy, Metropolis</div>
+        <div><i class="bi bi-clock-fill text-accent"></i> Mon - Sat: 7:00 AM – 7:00 PM</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ========================================================================
+       MAIN SECTION
+       ======================================================================== -->
+  <main id="main-content">
+    
+    <!-- ======================================================================
+         1. HERO V2: DARK THEME & GLOW EFFECTS
+         ====================================================================== -->
+    <section class="hero-v2" aria-labelledby="hero-v2-heading">
+      <div class="container">
+        <div class="hero-v2-grid">
+          
+          <!-- Text details and CTAs -->
+          <div class="hero-v2-content">
+            <span class="section-tag" style="background: rgba(230, 81, 0, 0.15); border-color: rgba(230, 81, 0, 0.3); color: var(--accent-amber); margin-bottom: 1.25rem;">
+              <i class="bi bi-lightning-charge-fill"></i> Industry standard excellence
+            </span>
+            <h1 class="hero-v2-title" id="hero-v2-heading">
+              ENGINEERED FOR POWER.<br>
+              <span class="glow-text">BUILT TO LAST.</span>
+            </h1>
+            <p class="hero-v2-description">
+              Vortex supplies heavy-duty power tools, custom tinting architectural paints, safety apparel, and robust plumbing fittings. Browse our premium collections or use our tools to calculate your materials.
+            </p>
+
+            <div class="hero-actions">
+              <a href="products.html" class="btn btn-primary btn-lg">
+                <span>Browse Products Catalog</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <button type="button" class="btn btn-outline-white btn-lg trigger-quote-modal">
+                <i class="bi bi-receipt"></i>
+                <span>Get Contractor Quote</span>
+              </button>
+            </div>
+
+            <!-- Stats strip -->
+            <div class="hero-v2-stats">
+              <div class="stat-box">
+                <h4>25K+</h4>
+                <p>In-Store Products</p>
+              </div>
+              <div class="stat-box">
+                <h4>150+</h4>
+                <p>Contractor Brands</p>
+              </div>
+              <div class="stat-box">
+                <h4>24H</h4>
+                <p>Site Delivery</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Glassmorphic Interactive Dashboard Panel -->
+          <div class="glass-card">
+            
+            <!-- Live Paint Color Visualizer -->
+            <div class="color-visualizer-container">
+              <div class="visualizer-header">
+                <h4><i class="bi bi-palette-fill text-accent"></i> Paint Tinting Preview</h4>
+                <span class="badge">Live Tinting</span>
+              </div>
+              
+              <!-- Room mockup room corners -->
+              <div class="room-preview" aria-label="Living room paint visualizer preview">
+                <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Floor -->
+                  <polygon points="0,200 400,200 400,250 0,250" fill="#202329" />
+                  <!-- Left Wall -->
+                  <polygon class="preview-wall" points="0,0 120,40 120,220 0,200" fill="#e65100" style="transition: fill var(--transition-smooth);" />
+                  <!-- Back Wall (Main Wall) -->
+                  <polygon class="preview-wall" points="120,40 280,40 280,220 120,220" fill="#e65100" style="transition: fill var(--transition-smooth);" />
+                  <!-- Right Wall -->
+                  <polygon class="preview-wall" points="280,40 400,0 400,200 280,220" fill="#e65100" style="transition: fill var(--transition-smooth);" />
+                  <!-- Ceiling -->
+                  <polygon points="0,0 400,0 280,40 120,40" fill="#121417" />
+                  <!-- Baseboard -->
+                  <polyline points="0,200 120,220 280,220 400,200" stroke="#8893a4" stroke-width="3" fill="none" />
+                  
+                  <!-- Wall Decoration Frame -->
+                  <rect x="155" y="65" width="90" height="60" fill="#1c1f24" stroke="#cbd5e1" stroke-width="2" />
+                  <text x="200" y="95" fill="#a6b0be" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="9" text-anchor="middle">VORTEX PAINT</text>
+                  <text x="200" y="108" fill="var(--accent-amber)" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="6" text-anchor="middle">ARCHITECTURAL</text>
+                  
+                  <!-- Window on Left Wall -->
+                  <polygon points="20,55 90,72 90,135 20,125" fill="#121417" stroke="#cbd5e1" stroke-width="1.5" />
+                  <line x1="55" y1="63" x2="55" y2="130" stroke="#cbd5e1" stroke-width="1" />
+                  <line x1="20" y1="92" x2="90" y2="105" stroke="#cbd5e1" stroke-width="1" />
+                  
+                  <!-- Modern Accent Chair -->
+                  <polygon points="295,175 340,170 348,195 298,200" fill="#e65100" />
+                  <polygon points="340,170 348,195 370,155 350,130" fill="#cf4600" />
+                  <line x1="298" y1="200" x2="296" y2="223" stroke="#cbd5e1" stroke-width="2.5" />
+                  <line x1="344" y1="195" x2="346" y2="218" stroke="#cbd5e1" stroke-width="2.5" />
+                </svg>
+              </div>
+
+              <!-- Color swatch list panel -->
+              <div class="swatch-panel">
+                <span class="swatch-title">Select Color Tint</span>
+                <div class="swatches-grid">
+                  <button type="button" class="color-swatch-btn active" style="background: #e65100;" data-hex="#e65100" data-name="Amber Glow" data-code="VT-1090" data-finish="Satin Sheen" aria-label="Amber Glow paint color swatch"></button>
+                  <button type="button" class="color-swatch-btn" style="background: #5e6776;" data-hex="#5e6776" data-name="Industrial Steel" data-code="VT-4022" data-finish="Velvet Matte" aria-label="Industrial Steel paint color swatch"></button>
+                  <button type="button" class="color-swatch-btn" style="background: #cf4600;" data-hex="#cf4600" data-name="Sunset Terracotta" data-code="VT-1080" data-finish="Gloss Finish" aria-label="Sunset Terracotta paint color swatch"></button>
+                  <button type="button" class="color-swatch-btn" style="background: #15803d;" data-hex="#15803d" data-name="Forest Moss" data-code="VT-7040" data-finish="Velvet Matte" aria-label="Forest Moss paint color swatch"></button>
+                  <button type="button" class="color-swatch-btn" style="background: #b5bdcb;" data-hex="#b5bdcb" data-name="Minimalist Sand" data-code="VT-9010" data-finish="Eggshell Finish" aria-label="Minimalist Sand paint color swatch"></button>
+                </div>
+              </div>
+
+              <!-- Selected color details -->
+              <div class="selected-color-info">
+                <div>
+                  <div class="color-details-name">Amber Glow</div>
+                  <div class="color-details-meta">VT-1090 | Satin Sheen</div>
+                </div>
+                <i class="bi bi-brush text-accent" style="font-size: 1.25rem;"></i>
+              </div>
+            </div>
+
+            <!-- Smart Paint Calculator/Estimator -->
+            <div class="estimator-card">
+              <h4 class="estimator-title"><i class="bi bi-calculator-fill text-accent"></i> Wall Surface Estimator</h4>
+              
+              <div class="estimator-inputs">
+                <div class="estimator-field">
+                  <label for="estimator-width">Wall Total Width</label>
+                  <div class="estimator-input-wrapper">
+                    <input type="number" id="estimator-width" value="20" min="1" step="0.5" aria-label="Total wall width in feet">
+                    <span class="unit">ft</span>
+                  </div>
+                </div>
+                <div class="estimator-field">
+                  <label for="estimator-height">Wall Total Height</label>
+                  <div class="estimator-input-wrapper">
+                    <input type="number" id="estimator-height" value="10" min="1" step="0.5" aria-label="Total wall height in feet">
+                    <span class="unit">ft</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="estimator-inputs">
+                <div class="estimator-field">
+                  <label for="estimator-doors">Number of Doors</label>
+                  <div class="estimator-input-wrapper">
+                    <input type="number" id="estimator-doors" value="1" min="0" aria-label="Number of doors to deduct">
+                  </div>
+                </div>
+                <div class="estimator-field">
+                  <label for="estimator-windows">Number of Windows</label>
+                  <div class="estimator-input-wrapper">
+                    <input type="number" id="estimator-windows" value="2" min="0" aria-label="Number of windows to deduct">
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" id="calc-estimate-btn" class="estimator-btn">
+                <i class="bi bi-calculator"></i> Calculate Volume Needed
+              </button>
+
+              <div class="estimator-results">
+                <div class="result-row">
+                  <span>Calculated Net Area:</span>
+                  <span class="result-val" id="result-area">--</span>
+                </div>
+                <div class="result-row">
+                  <span>Estimated Volume:</span>
+                  <span class="result-val highlight-val" id="result-volume">--</span>
+                </div>
+                <div class="result-row">
+                  <span>Recommended Cans:</span>
+                  <span class="result-val" id="result-cans">--</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. ASYMMETRIC MASONRY SHOWCASE
+         ====================================================================== -->
+    <section class="section-spacing asymmetric-section" aria-labelledby="showcase-heading">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="bi bi-stars"></i> Premium Collections</span>
+          <h2 class="section-title" id="showcase-heading">Modern Industrial Solutions</h2>
+          <p class="section-subtitle">
+            Explore our specialized contractor tools, premium custom coatings, and hardware built to rigorous industrial standards.
+          </p>
+        </div>
+
+        <div class="asymmetric-grid">
+          <!-- 60% Width Big Showcase Card -->
+          <div class="showcase-big-card">
+            <div class="card-content">
+              <span class="section-tag" style="background: rgba(230, 81, 0, 0.15); border-color: rgba(230, 81, 0, 0.3); color: var(--accent-amber); margin-bottom: 1rem;">
+                Contractor Favorite
+              </span>
+              <h3 style="font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 800; line-height: 1.2; margin-bottom: 1rem; color: #fff;">
+                Bosch Pro Brushless 20V Cordless Kits
+              </h3>
+              <p style="color: var(--charcoal-300); margin-bottom: 2rem; font-size: 1.05rem;">
+                Experience heavy-duty 65Nm torque, custom dual gearboxes, and twin 4.0Ah Li-Ion cells. Engineered for high performance on commercial jobsites.
+              </p>
+              <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <a href="products.html?category=tools" class="btn btn-primary">
+                  <span>View Drill Kits</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+                <button type="button" class="btn btn-outline-white trigger-quote-modal" data-product="Bosch Pro 20V Drill" data-category="Tools">
+                  Request Bulk Quote
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 40% Width Stacked Interactive Glow Cards -->
+          <div class="showcase-column">
+            
+            <!-- Glow Card 1 -->
+            <div class="interactive-glow-card">
+              <div class="glow-card-content">
+                <i class="bi bi-droplet-fill text-accent" style="font-size: 2rem; display: block; margin-bottom: 1rem;"></i>
+                <h4 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">
+                  Custom Paint Color Tinting
+                </h4>
+                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                  Our computer-controlled paint tinting machine matches over 1,000 architectural colors across premium Dulux and Asian Paints formulas.
+                </p>
+                <a href="about.html" class="text-accent" style="font-size: 0.875rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.25rem;">
+                  Learn About Tinting <i class="bi bi-arrow-right" style="font-size: 0.75rem;"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Glow Card 2 -->
+            <div class="interactive-glow-card">
+              <div class="glow-card-content">
+                <i class="bi bi-building-fill text-accent" style="font-size: 2rem; display: block; margin-bottom: 1rem;"></i>
+                <h4 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">
+                  Contractor B2B Supply
+                </h4>
+                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                  Get volume-tiered pricing, flexible billing accounts, dedicated support staff, and scheduled direct-to-site supply.
+                </p>
+                <a href="bulk-orders.html" class="text-accent" style="font-size: 0.875rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.25rem;">
+                  B2B Portal <i class="bi bi-arrow-right" style="font-size: 0.75rem;"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. COLLECTIONS EXPLORER: INTERACTIVE TAB PANELS
+         ====================================================================== -->
+    <section class="section-spacing" id="collections-explorer" style="background-color: var(--bg-surface-subtle);" aria-labelledby="explorer-heading">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-tag"><i class="bi bi-grid-fill"></i> Department Catalog</span>
+          <h2 class="section-title" id="explorer-heading">Interactive Products Explorer</h2>
+          <p class="section-subtitle">
+            Toggle between specialized hardware, tools, electrical supplies, and plumbing kits below with real-time stock status.
+          </p>
+        </div>
+
+        <div class="collections-tabs-container">
+          
+          <!-- Tab Navigation buttons -->
+          <div class="collections-nav-tabs">
+            <button type="button" class="collection-tab-btn active" data-tab="tools">Power Tools</button>
+            <button type="button" class="collection-tab-btn" data-tab="paints">Custom Finishes</button>
+            <button type="button" class="collection-tab-btn" data-tab="plumbing">Fittings &amp; Valves</button>
+            <button type="button" class="collection-tab-btn" data-tab="fasteners">Fasteners &amp; Screws</button>
+          </div>
+
+          <!-- Tab Content panes -->
+          <div class="collections-panes-wrapper">
+            
+            <!-- Pane 1: Tools (Active) -->
+            <div class="collection-pane active" id="pane-tools" role="tabpanel">
+              <div class="collection-grid">
+                
+                <!-- Product Card 1 -->
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/drill-brushless.png" alt="Bosch Cordless Drill" width="120" height="120">
+                    </div>
+                    <h4>Bosch Cordless Drill</h4>
+                    <p>Heavy-duty 20V brushless cordless drill with twin 4.0Ah battery packs.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$149.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Bosch Cordless Drill" data-category="Tools" aria-label="Enquire about Bosch Drill"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <!-- Reusing drill SVG style with rotation/scale visual differentiation -->
+                      <img src="assets/images/drill-brushless.png" alt="Makita Angle Grinder" style="filter: hue-rotate(180deg);" width="120" height="120">
+                    </div>
+                    <h4>Makita Angle Grinder</h4>
+                    <p>18V brushless 4.5-inch angle grinder with kickback protection.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$129.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Makita Angle Grinder" data-category="Tools" aria-label="Enquire about Makita Grinder"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/laser-tape-measure.png" alt="Laser Distance Meter" width="120" height="120">
+                    </div>
+                    <h4>Laser Distance Meter</h4>
+                    <p>Pro laser measure tool with 24-meter range and bright backlit screen.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$79.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Laser Distance Meter" data-category="Tools" aria-label="Enquire about Laser Measure"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/safety-helmet-goggles.png" alt="Contractor PPE Kit" width="120" height="120">
+                    </div>
+                    <h4>Contractor PPE Kit</h4>
+                    <p>Combines orange safety helmet, mesh goggles, and high-visibility strap.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$35.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Contractor PPE Kit" data-category="Safety" aria-label="Enquire about PPE Kit"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Pane 2: Paints -->
+            <div class="collection-pane" id="pane-paints" role="tabpanel">
+              <div class="collection-grid">
+                
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/paint-can-matte.png" alt="Velvet Matte Paint" width="120" height="120">
+                    </div>
+                    <h4>Vortex Velvet Matte</h4>
+                    <p>Velvet Matte 10L architectural acrylic wall paint with low VOC.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$62.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Vortex Velvet Matte Paint" data-category="Paints" aria-label="Enquire about Velvet Matte"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/paint-can-matte.png" alt="Gloss Amber Finish" style="filter: hue-rotate(90deg);" width="120" height="120">
+                    </div>
+                    <h4>Vortex Gloss Amber</h4>
+                    <p>Premium gloss exterior coating (5L can), weather resistant.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$52.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Vortex Gloss Amber" data-category="Paints" aria-label="Enquire about Gloss Amber"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/paint-roller-kit.png" alt="Paint Roller Kit" width="120" height="120">
+                    </div>
+                    <h4>Paint Roller Kit</h4>
+                    <p>Includes micro-fiber roller sleeve, steel frame rod, and tray.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$18.50</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Paint Roller Kit" data-category="Paints" aria-label="Enquire about Roller Kit"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/paint-can-matte.png" alt="Satin Wood Varnish" style="filter: grayscale(1) brightness(1.2);" width="120" height="120">
+                    </div>
+                    <h4>Satin Wood Varnish</h4>
+                    <p>High-transparency acrylic wood coating and sealer (1L can).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$24.99</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Satin Wood Varnish" data-category="Paints" aria-label="Enquire about Wood Varnish"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Pane 3: Plumbing -->
+            <div class="collection-pane" id="pane-plumbing" role="tabpanel">
+              <div class="collection-grid">
+                
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/brass-valve.png" alt="Brass Gate Valve" width="120" height="120">
+                    </div>
+                    <h4>Brass Gate Valve</h4>
+                    <p>Threaded 1-inch solid brass industrial gate fluid control valve.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$18.99</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Brass Gate Valve" data-category="Plumbing" aria-label="Enquire about Gate Valve"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/brass-valve.png" alt="Ball Valve 1/2" style="filter: hue-rotate(60deg) brightness(0.8);" width="120" height="120">
+                    </div>
+                    <h4>Stainless Ball Valve</h4>
+                    <p>High pressure 1/2-inch stainless steel quarter-turn ball valve.</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$12.49</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Stainless Ball Valve" data-category="Plumbing" aria-label="Enquire about Ball Valve"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/wire-cable-reel.png" alt="PEX Tubing Reel" style="filter: hue-rotate(240deg);" width="120" height="120">
+                    </div>
+                    <h4>PEX-B Tubing Reel</h4>
+                    <p>1/2-inch blue PEX flexible water supply tubing (100ft coil).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$45.00</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="PEX-B Tubing Reel" data-category="Plumbing" aria-label="Enquire about PEX Tubing"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/brass-valve.png" alt="Brass Hex Nipples" style="filter: saturate(0.2) brightness(1.5);" width="120" height="120">
+                    </div>
+                    <h4>Brass Hex Nipple</h4>
+                    <p>Double male threaded brass pipe joiner (3/4-inch, pack of 5).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$14.50</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Brass Hex Nipples" data-category="Plumbing" aria-label="Enquire about Hex Nipple"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Pane 4: Fasteners -->
+            <div class="collection-pane" id="pane-fasteners" role="tabpanel">
+              <div class="collection-grid">
+                
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/fasteners-pack.png" alt="Wood Screws Pack" width="120" height="120">
+                    </div>
+                    <h4>Wood Screws Pack</h4>
+                    <p>Galvanized steel countersunk flat head wood screws (500 pack).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$14.99</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Wood Screws Pack" data-category="Hardware" aria-label="Enquire about Wood Screws"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/fasteners-pack.png" alt="Anchor Expansion Bolts" style="filter: hue-rotate(150deg) brightness(0.8);" width="120" height="120">
+                    </div>
+                    <h4>Anchor Bolts Pack</h4>
+                    <p>Expansion heavy masonry concrete sleeve anchor bolts M10 (50 pack).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$22.49</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Anchor Sleeve Bolts" data-category="Hardware" aria-label="Enquire about Anchor Bolts"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/fasteners-pack.png" alt="Drywall Screws" style="filter: saturate(0.2) brightness(0.4);" width="120" height="120">
+                    </div>
+                    <h4>Drywall Screws Pack</h4>
+                    <p>Black phosphate bugle head sharp point drywall screws (1000 pack).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$19.99</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Drywall Screws Pack" data-category="Hardware" aria-label="Enquire about Drywall Screws"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="perspective-product-card">
+                  <div class="perspective-inner">
+                    <div class="product-image">
+                      <img src="assets/images/fasteners-pack.png" alt="Heavy Hex Nuts" style="filter: hue-rotate(90deg);" width="120" height="120">
+                    </div>
+                    <h4>Hex Nuts Pack</h4>
+                    <p>Zinc-plated heavy duty carbon steel hex nuts M8 (200 pack).</p>
+                    <div class="product-footer-row">
+                      <span class="product-price">$11.99</span>
+                      <button type="button" class="add-cart-btn trigger-quote-modal" data-product="Hex Nuts M8 Pack" data-category="Hardware" aria-label="Enquire about Hex Nuts"><i class="bi bi-receipt"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       QUOTE REQUEST MODAL (STANDARD)
+       ======================================================================== -->
+  <div class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="bi bi-file-earmark-text text-accent"></i> Request Trade Quote</h3>
+        <button type="button" class="modal-close-btn" aria-label="Close modal">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form class="quote-form-element">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="modal-client-name">Contact Person *</label>
+              <input type="text" id="modal-client-name" class="form-control" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modal-client-phone">Phone Number *</label>
+              <input type="tel" id="modal-client-phone" class="form-control" placeholder="e.g. +1 555-0100" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modal-client-email">Email Address *</label>
+              <input type="email" id="modal-client-email" class="form-control" placeholder="name@company.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modal-product-name">Product of Interest</label>
+              <input type="text" id="modal-product-name" class="form-control" placeholder="Specific item or category name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modal-order-qty">Estimated Quantity</label>
+              <input type="number" id="modal-order-qty" class="form-control" value="10" min="1">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="modal-user-segment">Account Type</label>
+              <select id="modal-user-segment" class="form-select">
+                <option value="retail">Retail / Homeowner</option>
+                <option value="contractor" selected>Registered Contractor</option>
+                <option value="builder">Builder / Architect</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label class="form-label">Additional Specifications / Notes</label>
+            <textarea class="form-control" rows="3" placeholder="Specify brand preference, sizes, or delivery requirements..."></textarea>
+          </div>
+          <div style="display: flex; gap: 0.75rem; justify-content: flex-end;">
+            <button type="button" class="btn btn-outline modal-cancel">Cancel</button>
+            <button type="submit" class="btn btn-primary">
+              <i class="bi bi-send-fill"></i> Send Quote Request
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #fff;">
+            <div class="brand-icon"><i class="bi bi-tools"></i></div>
+            <div class="brand-text">
+              <span class="brand-name" style="color: #fff;">VORTEX</span>
+              <span class="brand-tagline">HARDWARE &amp; PAINT</span>
+            </div>
+          </a>
+          <p>
+            Commercial hardware retailer, architectural paint dealer, and contractor supplier. Supplying dependable tools, fittings, and building materials since 1998.
+          </p>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Products -->
+        <div>
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=tools" class="footer-link">Hand &amp; Power Tools</a></li>
+            <li><a href="products.html?category=paints" class="footer-link">Paints &amp; Primers</a></li>
+            <li><a href="products.html?category=electrical" class="footer-link">Electrical Supplies</a></li>
+            <li><a href="products.html?category=plumbing" class="footer-link">Plumbing &amp; Valves</a></li>
+            <li><a href="products.html?category=hardware" class="footer-link">Building Hardware</a></li>
+            <li><a href="products.html?category=safety" class="footer-link">Safety &amp; PPE</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Company -->
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About Store</a></li>
+            <li><a href="categories.html" class="footer-link">Categories Hub</a></li>
+            <li><a href="brands.html" class="footer-link">Authorized Brands</a></li>
+            <li><a href="bulk-orders.html" class="footer-link">Bulk Orders &amp; B2B</a></li>
+            <li><a href="contact.html" class="footer-link">Store Location</a></li>
+            <li><a href="coming-soon.html" class="footer-link">Pro Desk Launch</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Direct Hotline -->
+        <div class="footer-newsletter">
+          <h4 class="footer-heading">Get Product Updates</h4>
+          <p>Subscribe for seasonal inventory arrivals, contractor promotions, and trade updates.</p>
+          
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address" required aria-label="Email address for newsletter">
+            <button type="submit" class="btn btn-primary btn-sm" style="min-height: 44px;">Subscribe</button>
+          </form>
+
+          <div style="font-size: 0.85rem; color: var(--charcoal-400); margin-top: 1rem;">
+            <div><i class="bi bi-geo-alt text-accent"></i> 450 Industrial Pkwy, Metropolis</div>
+            <div style="margin-top: 0.25rem;"><i class="bi bi-telephone text-accent"></i> +1 (800) 555-0199</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Vortex Hardware &amp; Paint Store. All rights reserved.
+        </div>
+        <div class="footer-legal-links">
+          <a href="about.html">Privacy Policy</a>
+          <a href="about.html">Terms of Supply</a>
+          <a href="about.html">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript Engine -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

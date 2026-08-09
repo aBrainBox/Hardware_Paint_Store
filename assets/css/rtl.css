@@ -1,0 +1,107 @@
+/* ==========================================================================
+   PREMIUM HARDWARE & PAINT STORE — RTL SUPPORT (RTL.CSS)
+   Complete Bidirectional Support for Arabic, Hebrew & RTL Languages
+   ========================================================================== */
+
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .brand-logo {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .header-actions {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-link::after {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .btn i {
+  transform: rotate(180deg);
+}
+
+[dir="rtl"] .btn:hover i {
+  transform: rotate(180deg) translateX(3px);
+}
+
+[dir="rtl"] .category-badge,
+[dir="rtl"] .product-badges {
+  left: auto;
+  right: 0.75rem;
+}
+
+[dir="rtl"] .product-quick-actions {
+  right: auto;
+  left: 0.75rem;
+  transform: translateX(-8px);
+}
+
+[dir="rtl"] .product-card:hover .product-quick-actions {
+  transform: translateX(0);
+}
+
+[dir="rtl"] .category-link-row i {
+  transform: rotate(180deg);
+}
+
+[dir="rtl"] .category-card:hover .category-link-row i {
+  transform: rotate(180deg) translateX(4px);
+}
+
+[dir="rtl"] .floating-badge.badge-top {
+  right: auto;
+  left: -1rem;
+}
+
+[dir="rtl"] .floating-badge.badge-bottom {
+  left: auto;
+  right: -1rem;
+}
+
+[dir="rtl"] .mobile-drawer {
+  right: auto;
+  left: 0;
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .mobile-drawer.active {
+  transform: translateX(0);
+}
+
+[dir="rtl"] .catalog-search-box i {
+  left: auto;
+  right: 0.875rem;
+}
+
+[dir="rtl"] .catalog-search-box input {
+  padding-left: 1rem;
+  padding-right: 2.5rem;
+}
+
+[dir="rtl"] .spec-table th {
+  text-align: right;
+}
+
+[dir="rtl"] .faq-header {
+  text-align: right;
+}
+
+[dir="rtl"] .toast-container {
+  left: auto;
+  right: 2rem;
+}
+
+[dir="rtl"] .back-to-top {
+  right: auto;
+  left: 2rem;
+}
+
+[dir="rtl"] .footer-link:hover {
+  padding-left: 0;
+  padding-right: 3px;
+}
