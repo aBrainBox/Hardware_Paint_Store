@@ -12,6 +12,12 @@
   flex-direction: row-reverse;
 }
 
+/* Navbar & Drawer brand logo: keep icon-left, text-right (same as footer) */
+[dir="rtl"] .site-header .brand-logo,
+[dir="rtl"] .mobile-drawer-header .brand-logo {
+  flex-direction: row;
+}
+
 [dir="rtl"] .header-actions {
   flex-direction: row-reverse;
 }
@@ -104,4 +110,35 @@
 [dir="rtl"] .footer-link:hover {
   padding-left: 0;
   padding-right: 3px;
+}
+
+/* Footer Brand RTL Alignment */
+[dir="rtl"] .footer-brand {
+  text-align: right;
+}
+
+[dir="rtl"] .footer-brand .brand-logo {
+  justify-content: flex-start;
+  flex-direction: row;
+}
+
+[dir="rtl"] .footer-brand p {
+  text-align: right;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+[dir="rtl"] .footer-brand > div:last-child {
+  justify-content: flex-start;
+}
+
+@media (max-width: 640px) {
+  [dir="rtl"] .floating-badge.badge-top {
+    right: auto;
+    left: 0.5rem;
+  }
+  [dir="rtl"] .floating-badge.badge-bottom {
+    left: auto;
+    right: 0.5rem;
+  }
 }

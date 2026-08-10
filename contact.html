@@ -88,12 +88,12 @@
           <li><a href="home2.html" class="mobile-submenu-item">Home 2 (Premium Grid)</a></li>
         </ul>
       </li>
-      <li class="mobile-nav-item"><a href="about.html"><span>About Us</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="about.html"><span>About</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="products.html"><span>Products</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="categories.html"><span>Categories</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="brands.html"><span>Brands</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="bulk-orders.html"><span>Bulk Orders</span> <i class="bi bi-chevron-right"></i></a></li>
-      <li class="mobile-nav-item"><a href="contact.html" class="active"><span>Contact &amp; Store</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="contact.html" class="active"><span>Contact</span> <i class="bi bi-chevron-right"></i></a></li>
     </ul>
     <div class="mobile-drawer-footer">
       <button type="button" class="btn btn-primary btn-lg w-100 trigger-quote-modal"><i class="bi bi-file-earmark-text"></i> Request a Quote</button>
@@ -117,7 +117,7 @@
     <!-- Main Contact & Location Layout -->
     <section class="section-spacing">
       <div class="container">
-        <div class="grid grid-2" style="gap: 3.5rem; align-items: flex-start;">
+        <div class="grid grid-2 contact-layout-grid" style="gap: 2.5rem; align-items: flex-start;">
           <!-- Left: Interactive Quote Form -->
           <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: clamp(1.75rem, 4vw, 2.75rem); box-shadow: var(--shadow-md);">
             <div style="margin-bottom: 1.5rem;">
@@ -176,8 +176,9 @@
           </div>
 
           <!-- Right: Department Info & Map -->
-          <div>
-            <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: 2rem; margin-bottom: 2rem; box-shadow: var(--shadow-sm);">
+          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+            <!-- Department Lines Card -->
+            <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: 2rem; box-shadow: var(--shadow-sm);">
               <h4 style="font-size: 1.15rem; margin-bottom: 1.25rem;">Direct Department Lines</h4>
               
               <div style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.9rem;">
@@ -209,6 +210,31 @@
                   </div>
                 </div>
               </div>
+
+              <!-- Social Icons -->
+              <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle);">
+                <p style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 0.85rem;">Follow Us</p>
+                <div style="display: flex; gap: 0.625rem; flex-wrap: wrap;">
+                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="Facebook" aria-label="Facebook" style="--social-color: #1877f2; color: #1877f2;">
+                    <i class="bi bi-facebook"></i>
+                  </a>
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="Instagram" aria-label="Instagram" style="--social-color: #e1306c; color: #e1306c;">
+                    <i class="bi bi-instagram"></i>
+                  </a>
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="LinkedIn" aria-label="LinkedIn" style="--social-color: #0a66c2; color: #0a66c2;">
+                    <i class="bi bi-linkedin"></i>
+                  </a>
+                  <a href="https://wa.me/15550199988" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="WhatsApp" aria-label="WhatsApp" style="--social-color: #25d366; color: #25d366;">
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="X (Twitter)" aria-label="X (Twitter)" style="--social-color: #14171a; color: var(--text-main);">
+                    <i class="bi bi-twitter-x"></i>
+                  </a>
+                  <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="YouTube" aria-label="YouTube" style="--social-color: #ff0000; color: #ff0000;">
+                    <i class="bi bi-youtube"></i>
+                  </a>
+                </div>
+              </div>
             </div>
 
             <!-- Store Location & Hours -->
@@ -221,12 +247,17 @@
                   <strong>Sunday:</strong> 9:00 AM – 4:00 PM
                 </div>
               </div>
-              <div class="store-map-placeholder" style="min-height: 240px;">
-                <img src="assets/images/store-front.png" alt="Vortex store location map placeholder" loading="lazy">
-                <div class="map-pin-overlay">
-                  <i class="bi bi-geo-alt-fill"></i>
-                  <h5>VORTEX STORE</h5>
-                </div>
+              <div style="min-height: 260px; border-radius: 0 0 var(--radius-2xl) var(--radius-2xl); overflow: hidden; line-height: 0;">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2175357647853!2d-73.98656682346199!3d40.74844537138798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1723243200000!5m2!1sen!2sus"
+                  width="100%"
+                  height="260"
+                  style="border: 0; display: block;"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Vortex Hardware & Paint Store Location"
+                ></iframe>
               </div>
             </div>
           </div>
@@ -262,7 +293,7 @@
             <label class="form-label">Requirement Details</label>
             <textarea class="form-control" rows="3" placeholder="Category or items you wish to quote for..."></textarea>
           </div>
-          <div style="display: flex; gap: 0.75rem; justify-content: flex-end;">
+          <div class="modal-footer-actions">
             <button type="button" class="btn btn-outline modal-cancel">Cancel</button>
             <button type="submit" class="btn btn-primary"><i class="bi bi-send-fill"></i> Submit</button>
           </div>

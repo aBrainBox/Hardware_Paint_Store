@@ -88,12 +88,12 @@
           <li><a href="home2.html" class="mobile-submenu-item">Home 2 (Premium Grid)</a></li>
         </ul>
       </li>
-      <li class="mobile-nav-item"><a href="about.html"><span>About Us</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="about.html"><span>About</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="products.html"><span>Products</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="categories.html"><span>Categories</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="brands.html"><span>Brands</span> <i class="bi bi-chevron-right"></i></a></li>
       <li class="mobile-nav-item"><a href="bulk-orders.html" class="active"><span>Bulk Orders</span> <i class="bi bi-chevron-right"></i></a></li>
-      <li class="mobile-nav-item"><a href="contact.html"><span>Contact &amp; Store</span> <i class="bi bi-chevron-right"></i></a></li>
+      <li class="mobile-nav-item"><a href="contact.html"><span>Contact</span> <i class="bi bi-chevron-right"></i></a></li>
     </ul>
     <div class="mobile-drawer-footer">
       <button type="button" class="btn btn-primary btn-lg w-100 trigger-quote-modal"><i class="bi bi-file-earmark-text"></i> Request a Quote</button>
@@ -113,7 +113,7 @@
             <p style="font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 2rem;">
               From renovation teams and plumbing contractors to commercial construction projects, get project-ready quantities, tiered wholesale pricing, and rapid staging.
             </p>
-            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <div class="bulk-hero-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
               <a href="#quote-form-section" class="btn btn-primary btn-lg">
                 <i class="bi bi-file-earmark-spreadsheet"></i> Submit Bill of Materials
               </a>
@@ -152,7 +152,7 @@
           <p class="section-subtitle">A straightforward 3-step quotation and supply process designed for busy project managers.</p>
         </div>
 
-        <div class="grid grid-3">
+        <div class="grid grid-3 workflow-grid">
           <div class="category-card" style="padding: 2.25rem;">
             <div style="width: 48px; height: 48px; border-radius: var(--radius-full); background: var(--accent-amber); color: #fff; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; margin-bottom: 1.25rem;">
               1
@@ -183,7 +183,7 @@
     <!-- Interactive Project Quotation Form Section -->
     <section id="quote-form-section" class="section-spacing-sm" style="background: var(--bg-surface); border-top: 1px solid var(--border-subtle);">
       <div class="container">
-        <div style="max-width: 800px; margin: 0 auto; background: var(--bg-main); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: clamp(2rem, 5vw, 3.5rem); box-shadow: var(--shadow-lg);">
+        <div style="max-width: 800px; margin: 0 auto; background: var(--bg-main); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: clamp(1.25rem, 5vw, 3.5rem); box-shadow: var(--shadow-lg); overflow: hidden; box-sizing: border-box;">
           <div style="margin-bottom: 2rem;">
             <span class="section-tag"><i class="bi bi-send-check"></i> Project Quotation</span>
             <h2 style="font-size: 1.85rem; margin-bottom: 0.5rem;">Request a Project Quote</h2>
@@ -278,7 +278,7 @@
             <label class="form-label">Requirement Details</label>
             <textarea class="form-control" rows="3" placeholder="Category or items you wish to quote for..."></textarea>
           </div>
-          <div style="display: flex; gap: 0.75rem; justify-content: flex-end;">
+          <div class="modal-footer-actions">
             <button type="button" class="btn btn-outline modal-cancel">Cancel</button>
             <button type="submit" class="btn btn-primary"><i class="bi bi-send-fill"></i> Submit</button>
           </div>

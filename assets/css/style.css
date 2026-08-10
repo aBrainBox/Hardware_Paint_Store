@@ -92,6 +92,7 @@ html {
   font-size: 16px;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -106,6 +107,7 @@ body {
   flex-direction: column;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  padding-top: var(--header-height);
 }
 
 main {
@@ -426,7 +428,7 @@ p:last-child {
    5. HEADER & STICKY NAVBAR
    -------------------------------------------------------------------------- */
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -544,6 +546,13 @@ p:last-child {
   gap: 0.75rem;
 }
 
+.header-actions .btn-sm {
+  height: 42px;
+  min-height: 42px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
 /* Theme Toggle Button */
 .theme-toggle-btn {
   width: 42px;
@@ -576,11 +585,15 @@ p:last-child {
 .rtl-toggle-btn {
   font-size: 0.8125rem;
   font-weight: 700;
-  padding: 0.45rem 0.8rem;
+  height: 42px;
+  padding: 0 0.9rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
   background: var(--bg-surface);
   color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   transition: all var(--transition-fast);
 }
 
@@ -672,7 +685,8 @@ p:last-child {
 .mobile-nav-item a {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 0.5rem;
   padding: 0.85rem 1rem;
   border-radius: var(--radius-md);
   font-family: var(--font-display);
@@ -680,6 +694,10 @@ p:last-child {
   font-weight: 600;
   color: var(--text-main);
   transition: all var(--transition-fast);
+}
+
+.mobile-nav-item a .bi-chevron-right {
+  display: none;
 }
 
 .mobile-nav-item a:hover,
@@ -696,6 +714,10 @@ p:last-child {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+}
+
+.mobile-drawer-footer .trigger-quote-modal {
+  display: none;
 }
 
 .store-quick-contact {
@@ -818,7 +840,6 @@ p:last-child {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-2xl);
-  overflow: hidden;
   box-shadow: var(--shadow-xl);
   aspect-ratio: 4/3.4;
 }
@@ -828,6 +849,8 @@ p:last-child {
   width: 100%;
   height: 100%;
   background: #1a1d21;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
 }
 
 .hero-image-wrapper img {
@@ -922,6 +945,11 @@ p:last-child {
   border-radius: var(--radius-lg);
   border: 1px solid transparent;
   transition: all var(--transition-normal);
+  height: 100%;
+}
+
+section[aria-labelledby="why-heading"] .grid {
+  grid-auto-rows: 1fr;
 }
 
 .trust-card:hover {
@@ -995,8 +1023,8 @@ p:last-child {
 .category-image-box img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  padding: 0.75rem;
+  object-fit: cover;
+  padding: 0;
   transition: transform var(--transition-smooth);
 }
 
@@ -1120,8 +1148,8 @@ p:last-child {
 
 .product-badges {
   position: absolute;
-  top: 0.75rem;
-  left: 0.75rem;
+  top: 1.25rem;
+  left: 1.25rem;
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
@@ -2089,6 +2117,33 @@ textarea.form-control {
   padding: 1.75rem;
 }
 
+/* Modal Footer Button Row */
+.modal-footer-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-footer-actions .btn {
+  min-width: 110px;
+  height: 46px;
+  min-height: 46px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .modal-footer-actions {
+    flex-direction: column-reverse;
+    gap: 0.625rem;
+  }
+  .modal-footer-actions .btn {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
 /* --------------------------------------------------------------------------
    20. TOAST NOTIFICATIONS
    -------------------------------------------------------------------------- */
@@ -2172,6 +2227,28 @@ textarea.form-control {
   .grid-3 {
     grid-template-columns: repeat(2, 1fr);
   }
+  .workflow-grid > div:last-child {
+    grid-column: span 2;
+    max-width: calc(50% - 0.75rem);
+    margin: 0 auto;
+  }
+  .vision-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem !important;
+  }
+  .vision-grid > div:first-child {
+    text-align: center;
+  }
+  .trust-card.about-card:last-child {
+    grid-column: span 2;
+    justify-self: center;
+    width: calc((100% - 1.5rem) / 2);
+  }
+  .about-card:not(.trust-card):last-child {
+    grid-column: span 2;
+    justify-self: center;
+    width: calc((100% - 2rem) / 2);
+  }
   .grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2184,6 +2261,28 @@ textarea.form-control {
   }
   .catalog-layout {
     grid-template-columns: 1fr;
+  }
+  .callout-banner-grid {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 1.5rem !important;
+  }
+  .callout-actions {
+    justify-content: center;
+  }
+  .brand-grid-row .category-card:last-child {
+    grid-column: span 2;
+    justify-self: center;
+    width: calc((100% - 1.5rem) / 2);
+  }
+  .bulk-hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .bulk-hero-actions .btn {
+    width: 100%;
+    justify-content: center;
   }
   .catalog-sidebar {
     display: none;
@@ -2205,6 +2304,11 @@ textarea.form-control {
   }
   .finder-form-grid {
     grid-template-columns: 1fr 1fr;
+  }
+  .finder-form-grid > div:last-child {
+    grid-column: span 2;
+    justify-self: center;
+    width: 50%;
   }
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -2259,7 +2363,8 @@ textarea.form-control {
     margin-right: auto;
     display: flex;
     justify-content: center;
-    max-width: max-content;
+    width: 100%;
+    max-width: 100%;
   }
 
   /* Store Info Section */
@@ -2285,6 +2390,10 @@ textarea.form-control {
   .section-header .section-tag {
     justify-content: center !important;
   }
+  .section-header.flex-header {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
 }
 
 /* Mobile (< 640px - 320px, 360px, 375px, 390px, 430px) */
@@ -2300,12 +2409,17 @@ textarea.form-control {
     grid-template-columns: 1fr;
   }
   .floating-badge {
-    position: static;
-    margin: 1rem auto 0 auto !important;
-    animation: none;
-    display: flex;
-    justify-content: center;
-    max-width: max-content;
+    position: absolute;
+    animation: float 4s ease-in-out infinite alternate;
+  }
+  .floating-badge.badge-top {
+    top: 1rem;
+    right: 0.5rem;
+  }
+  .floating-badge.badge-bottom {
+    bottom: 1rem;
+    left: 0.5rem;
+    animation-delay: -2s;
   }
   .trust-grid {
     grid-template-columns: 1fr;
@@ -2316,14 +2430,44 @@ textarea.form-control {
   .grid-6 {
     grid-template-columns: 1fr;
   }
+  .btn-lg {
+    width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+    text-align: center;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .workflow-grid > div:last-child {
+    grid-column: span 1;
+    max-width: 100%;
+    margin: 0;
+  }
+  .trust-card.about-card:last-child,
+  .about-card:not(.trust-card):last-child {
+    grid-column: span 1;
+    justify-self: stretch;
+    width: 100%;
+  }
+  .contractor-grid {
+    padding: 2rem 1.25rem;
+  }
   .contractor-perks {
     grid-template-columns: 1fr;
+  }
+  .contractor-quote-card {
+    padding: 1.5rem 1.25rem;
   }
   .paint-swatch-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .finder-form-grid {
     grid-template-columns: 1fr;
+  }
+  .finder-form-grid > div:last-child {
+    grid-column: span 1;
+    justify-self: stretch;
+    width: 100%;
   }
   .footer-grid {
     grid-template-columns: 1fr;
@@ -2364,6 +2508,47 @@ textarea.form-control {
     width: 100%;
   }
   .hero-actions .btn {
+    width: 100%;
+  }
+  .mobile-drawer-footer .trigger-quote-modal {
+    display: inline-flex;
+  }
+  .showcase-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .community-grid > div:last-child {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .catalog-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+  }
+  .catalog-toolbar-actions {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.75rem !important;
+    width: 100%;
+  }
+  .callout-banner-grid {
+    text-align: center;
+    justify-content: center;
+  }
+  .callout-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .callout-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .brand-grid-row .category-card:last-child {
+    grid-column: span 1;
+    justify-self: stretch;
     width: 100%;
   }
 }
@@ -2464,19 +2649,21 @@ textarea.form-control {
   overflow: hidden;
   transition: max-height var(--transition-normal) ease-out;
   list-style: none;
-  padding-left: 1rem;
-  border-left: 2px solid var(--border-subtle);
-  margin-left: 1.25rem;
+  padding-left: 0;
+  border-left: none;
+  margin-left: 0;
   margin-top: 0.25rem;
   margin-bottom: 0.25rem;
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 0.25rem;
 }
 
 .mobile-submenu-item {
   display: flex;
   align-items: center;
+  justify-content: center;
   padding: 0.6rem 1rem;
   font-family: var(--font-display);
   font-size: 0.95rem;
@@ -2566,6 +2753,14 @@ textarea.form-control {
   margin-bottom: 2.25rem;
   max-width: 600px;
   line-height: 1.6;
+}
+
+.hero-v2 .hero-actions {
+  max-width: 560px;
+}
+
+.hero-v2 .hero-actions .btn {
+  flex: 1;
 }
 
 .hero-v2-stats {
@@ -2897,6 +3092,15 @@ textarea.form-control {
   position: relative;
   z-index: 2;
   max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.showcase-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .showcase-big-card .product-visual {
@@ -3086,7 +3290,10 @@ textarea.form-control {
 }
 
 .perspective-inner .product-image img {
-  max-height: 100%;
+  width: 85% !important;
+  height: 85% !important;
+  max-width: 85% !important;
+  max-height: 85% !important;
   object-fit: contain;
   transition: transform var(--transition-normal);
 }
@@ -3189,3 +3396,100 @@ textarea.form-control {
   box-shadow: var(--shadow-md) !important;
 }
 
+/* Contact Page Layout */
+@media (max-width: 1024px) {
+  .contact-layout-grid {
+    gap: 2rem !important;
+  }
+}
+
+/* Social Icon Hover Effects */
+.social-icon-btn {
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  background: var(--bg-surface-subtle);
+  border-color: var(--border-subtle);
+  transition: background-color 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              color 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-icon-btn:hover {
+  background-color: var(--social-color) !important;
+  border-color: var(--social-color) !important;
+  color: #ffffff !important;
+  transform: translateY(-4px) scale(1.12);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18), 0 0 0 3px color-mix(in srgb, var(--social-color) 25%, transparent);
+}
+
+.social-icon-btn:active {
+  transform: translateY(-1px) scale(1.04);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================================
+   HOME2 — NEW SECTION HOVER EFFECTS
+   ============================================================ */
+
+/* --- Section 4: USP / Why Choose Vortex Cards --- */
+.h2-usp-card {
+  padding: 2rem;
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  transition: transform 0.24s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.24s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.24s cubic-bezier(0.4, 0, 0.2, 1),
+              background-color 0.24s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+}
+
+.h2-usp-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-amber-border);
+  background: var(--bg-surface);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12),
+              0 0 0 1px var(--accent-amber-border),
+              0 4px 12px color-mix(in srgb, var(--accent-amber) 12%, transparent);
+}
+
+.h2-usp-card:hover > div:first-child {
+  background: var(--accent-amber) !important;
+  border-color: var(--accent-amber) !important;
+}
+
+.h2-usp-card:hover > div:first-child i {
+  color: #ffffff !important;
+}
+
+/* --- Section 5: Trade Benefit Rows --- */
+.h2-benefit-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.5rem;
+  background: var(--charcoal-900);
+  border: 1px solid var(--charcoal-700);
+  border-radius: var(--radius-xl);
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              background-color 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+}
+
+.h2-benefit-row:hover {
+  transform: translateX(6px);
+  border-color: var(--accent-amber);
+  background: color-mix(in srgb, var(--charcoal-900) 90%, var(--accent-amber) 10%);
+  box-shadow: -4px 0 0 0 var(--accent-amber),
+              0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.h2-benefit-row:hover > i {
+  transform: scale(1.2);
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
