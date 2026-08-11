@@ -794,6 +794,10 @@ p:last-child {
   margin-bottom: 2.5rem;
 }
 
+.hero-actions .btn {
+  min-width: 240px;
+}
+
 .hero-trust-indicators {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1438,6 +1442,7 @@ section[aria-labelledby="why-heading"] .grid {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
+  height: 100%;
 }
 
 .form-label {
@@ -1458,6 +1463,7 @@ section[aria-labelledby="why-heading"] .grid {
   border-radius: var(--radius-md);
   color: var(--text-main);
   transition: all var(--transition-fast);
+  margin-top: auto;
 }
 
 .form-control:focus,
@@ -2213,6 +2219,9 @@ textarea.form-control {
   .mobile-nav-toggle {
     display: flex;
   }
+  .header-actions .btn-quote-desktop {
+    display: none;
+  }
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
@@ -2314,11 +2323,22 @@ textarea.form-control {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
   }
-  .footer-brand {
-    grid-column: span 2;
+  .footer-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
+  .footer-brand,
   .footer-newsletter {
     grid-column: span 2;
+  }
+  .footer-links {
+    align-items: center;
+  }
+  .footer-newsletter .newsletter-form {
+    width: 100%;
+    justify-content: center;
   }
 
   /* Center alignments for tablet view */
@@ -2401,9 +2421,6 @@ textarea.form-control {
   :root {
     --container-padding: 1rem;
     --header-height: 68px;
-  }
-  .header-actions .btn-quote-desktop {
-    display: none;
   }
   .hero-trust-indicators {
     grid-template-columns: 1fr;
@@ -2728,6 +2745,13 @@ textarea.form-control {
   align-items: center;
   position: relative;
   z-index: 2;
+}
+
+.hero-v2-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 .hero-v2-title {
@@ -3241,10 +3265,16 @@ textarea.form-control {
   .collection-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+  .collection-grid > div:nth-child(4) {
+    grid-column: 2;
+  }
 }
 @media (max-width: 768px) {
   .collection-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .collection-grid > div:nth-child(4) {
+    grid-column: auto;
   }
 }
 @media (max-width: 480px) {
@@ -3492,4 +3522,39 @@ textarea.form-control {
 .h2-benefit-row:hover > i {
   transform: scale(1.2);
   transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Promise Grid Borders & Layout */
+.promise-grid > div {
+  border-right: 1px solid var(--border-subtle);
+}
+.promise-grid > div:last-child {
+  border-right: none;
+}
+
+@media (max-width: 1024px) {
+  .promise-grid > div:nth-child(1),
+  .promise-grid > div:nth-child(2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .promise-grid > div:nth-child(2) {
+    border-right: none;
+  }
+  .promise-grid > div:last-child {
+    grid-column: span 2;
+    width: 50%;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .promise-grid > div {
+    border-right: none !important;
+    border-bottom: 1px solid var(--border-subtle) !important;
+  }
+  .promise-grid > div:last-child {
+    grid-column: span 1;
+    width: 100%;
+    border-bottom: none !important;
+  }
 }
