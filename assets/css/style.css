@@ -743,8 +743,9 @@ p:last-child {
 .page-hero-banner {
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border-subtle);
-  padding: clamp(3.5rem, 5vw, 4.5rem) 0;
-  min-height: 240px;
+  padding-top: clamp(4.5rem, 6.5vw, 5.5rem);
+  padding-bottom: clamp(3.5rem, 5vw, 4.5rem);
+  min-height: 250px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -757,7 +758,7 @@ p:last-child {
 
 .hero-section {
   position: relative;
-  padding-top: clamp(3.5rem, 5.5vw, 5rem);
+  padding-top: clamp(4.5rem, 6.5vw, 5.5rem);
   padding-bottom: clamp(3.5rem, 5.5vw, 5rem);
   min-height: clamp(520px, 55vh, 600px);
   display: flex;
@@ -2826,7 +2827,7 @@ textarea.form-control {
 /* Hero V2 (Dark, Industrial Glow) */
 .hero-v2 {
   position: relative;
-  padding-top: clamp(3.5rem, 5.5vw, 5rem);
+  padding-top: clamp(4.5rem, 6.5vw, 5.5rem);
   padding-bottom: clamp(3.5rem, 5.5vw, 5rem);
   min-height: clamp(520px, 55vh, 600px);
   display: flex;
