@@ -843,13 +843,18 @@ p:last-child {
 
 .hero-actions .btn,
 .bulk-hero-actions .btn {
-  flex: 0 0 215px;
-  min-width: 215px;
-  padding-left: 1.25rem;
-  padding-right: 1.25rem;
+  flex: 0 0 225px;
+  width: 225px;
+  min-width: 225px;
+  height: 54px;
+  min-height: 54px;
+  padding: 0 1.25rem;
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
   text-align: center;
   box-sizing: border-box;
+  line-height: 1;
 }
 
 @media (max-width: 520px) {
@@ -857,6 +862,7 @@ p:last-child {
   .bulk-hero-actions .btn {
     flex: 1 1 100%;
     width: 100%;
+    max-width: 100%;
     min-width: 0;
   }
 }
