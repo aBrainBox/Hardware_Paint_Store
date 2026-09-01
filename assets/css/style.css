@@ -741,19 +741,36 @@ p:last-child {
 
 /* Standardized Inner Page Hero Banners */
 .page-hero-banner {
-  background: var(--bg-surface);
+  background: radial-gradient(circle at 90% 10%, rgba(230, 81, 0, 0.08) 0%, transparent 45%),
+              radial-gradient(circle at 10% 90%, rgba(26, 86, 219, 0.04) 0%, transparent 40%),
+              var(--bg-surface);
   border-bottom: 1px solid var(--border-subtle);
   padding-top: clamp(4.5rem, 6.5vw, 5.5rem);
   padding-bottom: clamp(3.5rem, 5vw, 4.5rem);
-  min-height: 250px;
+  min-height: clamp(440px, 48vh, 500px);
   display: flex;
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
+  position: relative;
 }
 
 .page-hero-banner .container {
   width: 100%;
+}
+
+.page-hero-banner h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  line-height: 1.18;
+  margin-bottom: 0.85rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.page-hero-banner p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
 }
 
 .hero-section {
@@ -791,10 +808,13 @@ p:last-child {
   margin-bottom: 1.25rem;
 }
 
-.hero-title {
+.hero-title,
+.hero-v2-title {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
   margin-bottom: 1.25rem;
-  line-height: 1.1;
+  line-height: 1.18;
   font-weight: 600;
+  letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
@@ -821,8 +841,24 @@ p:last-child {
   margin-bottom: 2.5rem;
 }
 
-.hero-actions .btn {
-  min-width: 240px;
+.hero-actions .btn,
+.bulk-hero-actions .btn {
+  flex: 0 0 215px;
+  min-width: 215px;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+@media (max-width: 520px) {
+  .hero-actions .btn,
+  .bulk-hero-actions .btn {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+  }
 }
 
 .hero-trust-indicators {

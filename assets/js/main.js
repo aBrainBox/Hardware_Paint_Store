@@ -37,8 +37,6 @@
       const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
       const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
       applyTheme(newTheme);
-      const toastIcon = newTheme === 'dark' ? 'bi-moon-stars-fill' : 'bi-sun-fill';
-      showToast(`Switched to ${newTheme} mode`, toastIcon);
     });
   });
 
