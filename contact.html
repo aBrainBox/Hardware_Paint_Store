@@ -102,7 +102,7 @@
 
   <main id="main-content">
     <!-- Header Banner -->
-    <section style="background: var(--bg-surface); border-bottom: 1px solid var(--border-subtle); padding: 3.5rem 0;">
+    <section class="page-hero-banner">
       <div class="container" style="text-align: center;">
         <div class="section-header" style="max-width: 760px; margin: 0 auto;">
           <span class="section-tag" style="display: inline-flex; justify-content: center; margin-bottom: 0.75rem;"><i class="bi bi-geo-alt-fill" style="margin-right: 0.35rem;"></i> Store Location &amp; Quotations</span>
@@ -117,9 +117,10 @@
     <!-- Main Contact & Location Layout -->
     <section class="section-spacing">
       <div class="container">
-        <div class="grid grid-2 contact-layout-grid" style="gap: 2.5rem; align-items: flex-start;">
-          <!-- Left: Interactive Quote Form -->
-          <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: clamp(1.75rem, 4vw, 2.75rem); box-shadow: var(--shadow-md);">
+        <!-- Top Row: Enquiry Form + Department Lines -->
+        <div class="grid grid-2 contact-layout-grid" style="gap: 2.5rem; align-items: stretch;">
+          <!-- Left Column: Interactive Quote Form Card -->
+          <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: clamp(1.75rem, 4vw, 2.75rem); box-shadow: var(--shadow-md); height: 100%; box-sizing: border-box;">
             <div style="margin-bottom: 1.5rem;">
               <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">Direct Store Enquiry</h3>
               <p style="font-size: 0.9rem; margin: 0;">Our sales desk responds within 2 business hours during store hours.</p>
@@ -175,46 +176,58 @@
             </form>
           </div>
 
-          <!-- Right: Department Info & Map -->
-          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <!-- Right Column: Department Info & Social Channels -->
+          <div style="display: flex; flex-direction: column; gap: 1.5rem; justify-content: space-between; height: 100%;">
             <!-- Department Lines Card -->
-            <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: 2rem; box-shadow: var(--shadow-sm);">
-              <h4 style="font-size: 1.15rem; margin-bottom: 1.25rem;">Direct Department Lines</h4>
+            <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: 2rem; box-shadow: var(--shadow-sm); flex: 1;">
+              <h4 style="font-size: 1.25rem; margin-bottom: 1.25rem;">Direct Department Lines</h4>
               
-              <div style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.9rem;">
-                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
-                  <i class="bi bi-telephone-fill text-accent" style="font-size: 1.1rem; margin-top: 0.1rem;"></i>
+              <div style="display: flex; flex-direction: column; gap: 1.25rem; font-size: 0.95rem;">
+                <div style="display: flex; align-items: flex-start; gap: 0.85rem;">
+                  <div style="width: 38px; height: 38px; border-radius: var(--radius-md); background: var(--accent-amber-subtle); color: var(--accent-amber); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem;">
+                    <i class="bi bi-telephone-fill"></i>
+                  </div>
                   <div>
-                    <strong>Contractor &amp; Bulk Desk:</strong> +1 (800) 555-0199 (Ext. 1)
+                    <strong>Contractor &amp; Bulk Desk:</strong><br>
+                    <a href="tel:+18005550199" style="color: var(--accent-amber); font-weight: 700; font-size: 1rem;">+1 (800) 555-0199 (Ext. 1)</a>
                   </div>
                 </div>
 
-                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
-                  <i class="bi bi-paint-bucket text-accent" style="font-size: 1.1rem; margin-top: 0.1rem;"></i>
+                <div style="display: flex; align-items: flex-start; gap: 0.85rem;">
+                  <div style="width: 38px; height: 38px; border-radius: var(--radius-md); background: rgba(2, 132, 199, 0.1); color: var(--accent-blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem;">
+                    <i class="bi bi-paint-bucket"></i>
+                  </div>
                   <div>
-                    <strong>Paint &amp; Tinting Studio:</strong> +1 (800) 555-0199 (Ext. 2)
+                    <strong>Paint &amp; Tinting Studio:</strong><br>
+                    <a href="tel:+18005550199" style="color: var(--accent-amber); font-weight: 700; font-size: 1rem;">+1 (800) 555-0199 (Ext. 2)</a>
                   </div>
                 </div>
 
-                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
-                  <i class="bi bi-lightning-charge-fill text-accent" style="font-size: 1.1rem; margin-top: 0.1rem;"></i>
+                <div style="display: flex; align-items: flex-start; gap: 0.85rem;">
+                  <div style="width: 38px; height: 38px; border-radius: var(--radius-md); background: rgba(21, 128, 61, 0.1); color: var(--accent-green); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem;">
+                    <i class="bi bi-lightning-charge-fill"></i>
+                  </div>
                   <div>
-                    <strong>Electrical &amp; Plumbing Desk:</strong> +1 (800) 555-0199 (Ext. 3)
+                    <strong>Electrical &amp; Plumbing Desk:</strong><br>
+                    <a href="tel:+18005550199" style="color: var(--accent-amber); font-weight: 700; font-size: 1rem;">+1 (800) 555-0199 (Ext. 3)</a>
                   </div>
                 </div>
 
-                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
-                  <i class="bi bi-whatsapp text-accent" style="font-size: 1.1rem; margin-top: 0.1rem;"></i>
+                <div style="display: flex; align-items: flex-start; gap: 0.85rem;">
+                  <div style="width: 38px; height: 38px; border-radius: var(--radius-md); background: var(--accent-amber-subtle); color: var(--accent-amber); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem;">
+                    <i class="bi bi-whatsapp"></i>
+                  </div>
                   <div>
-                    <strong>Instant WhatsApp Trade Hotline:</strong> +1 (555) 019-9988
+                    <strong>Instant WhatsApp Trade Hotline:</strong><br>
+                    <a href="https://wa.me/15550199988" target="_blank" rel="noopener noreferrer" style="color: var(--accent-amber); font-weight: 700; font-size: 1rem;">+1 (555) 019-9988</a>
                   </div>
                 </div>
               </div>
 
               <!-- Social Icons -->
-              <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle);">
+              <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle);">
                 <p style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 0.85rem;">Follow Us</p>
-                <div style="display: flex; gap: 0.625rem; flex-wrap: wrap;">
+                <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
                   <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only social-icon-btn" title="Facebook" aria-label="Facebook" style="--social-color: #1877f2; color: #1877f2;">
                     <i class="bi bi-facebook"></i>
                   </a>
@@ -236,30 +249,34 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
 
-            <!-- Store Location & Hours -->
-            <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); overflow: hidden; box-shadow: var(--shadow-sm);">
-              <div style="padding: 1.75rem;">
-                <h4 style="font-size: 1.15rem; margin-bottom: 0.5rem;">Store Address &amp; Hours</h4>
-                <p style="font-size: 0.9rem; margin-bottom: 1rem;">450 Industrial Parkway, Suite 10, Metropolis, NY 10001</p>
-                <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-                  <strong>Monday – Saturday:</strong> 7:00 AM – 7:00 PM<br>
-                  <strong>Sunday:</strong> 9:00 AM – 4:00 PM
-                </div>
+        <!-- Full-Width Store Location & Interactive Map Section -->
+        <div style="margin-top: 3rem; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); overflow: hidden; box-shadow: var(--shadow-sm); width: 100%;">
+          <div style="padding: 1.75rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.25rem; background: var(--bg-surface);">
+            <div>
+              <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
+                <i class="bi bi-geo-alt-fill text-accent" style="font-size: 1.35rem;"></i>
+                <h4 style="font-size: 1.25rem; margin: 0;">Store Address &amp; Interactive Location Map</h4>
               </div>
-              <div style="min-height: 260px; border-radius: 0 0 var(--radius-2xl) var(--radius-2xl); overflow: hidden; line-height: 0;">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2175357647853!2d-73.98656682346199!3d40.74844537138798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1723243200000!5m2!1sen!2sus"
-                  width="100%"
-                  height="260"
-                  style="border: 0; display: block;"
-                  allowfullscreen=""
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                  title="Vortex Hardware & Paint Store Location"
-                ></iframe>
-              </div>
+              <p style="font-size: 0.95rem; color: var(--text-secondary); margin: 0;">450 Industrial Parkway, Suite 10, Metropolis, NY 10001</p>
             </div>
+            <div style="font-size: 0.875rem; color: var(--text-main); line-height: 1.5; background: var(--bg-surface-subtle); padding: 0.75rem 1.25rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle);">
+              <strong>Store Hours:</strong> Mon – Sat: 7:00 AM – 7:00 PM &nbsp;|&nbsp; Sun: 9:00 AM – 4:00 PM
+            </div>
+          </div>
+          <div style="min-height: 380px; border-radius: 0 0 var(--radius-2xl) var(--radius-2xl); overflow: hidden; line-height: 0;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2175357647853!2d-73.98656682346199!3d40.74844537138798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1723243200000!5m2!1sen!2sus"
+              width="100%"
+              height="380"
+              style="border: 0; display: block;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Vortex Hardware & Paint Store Location Map"
+            ></iframe>
           </div>
         </div>
       </div>
@@ -308,10 +325,10 @@
       <div class="footer-grid">
         <!-- Col 1: Brand -->
         <div class="footer-brand">
-          <a href="index.html" class="brand-logo" style="color: #fff;">
+          <a href="index.html" class="brand-logo">
             <div class="brand-icon"><i class="bi bi-tools"></i></div>
             <div class="brand-text">
-              <span class="brand-name" style="color: #fff;">VORTEX</span>
+              <span class="brand-name">VORTEX</span>
               <span class="brand-tagline">HARDWARE &amp; PAINT</span>
             </div>
           </a>
@@ -319,10 +336,10 @@
             Commercial hardware retailer, architectural paint dealer, and contractor supplier. Supplying dependable tools, fittings, and building materials since 1998.
           </p>
           <div style="display: flex; gap: 0.75rem;">
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" style="background: var(--charcoal-900); border-color: var(--charcoal-700); color: #cbd5e1;" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
           </div>
         </div>
 
@@ -362,7 +379,7 @@
             <button type="submit" class="btn btn-primary btn-sm" style="min-height: 44px;">Subscribe</button>
           </form>
 
-          <div style="font-size: 0.85rem; color: var(--charcoal-400); margin-top: 1rem;">
+          <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 1rem;">
             <div><i class="bi bi-geo-alt text-accent"></i> 450 Industrial Pkwy, Metropolis</div>
             <div style="margin-top: 0.25rem;"><i class="bi bi-telephone text-accent"></i> +1 (800) 555-0199</div>
           </div>
